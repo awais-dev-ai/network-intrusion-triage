@@ -14,8 +14,9 @@ __pycache__/
 # Generated processed data (regenerated via python -m src.pipeline)
 data/processed/
 
-# Streamlit local secrets/cache
-.streamlit/
+# Streamlit local secrets/cache (theme config stays tracked)
+.streamlit/*
+!.streamlit/config.toml
 
 # OS / Editor
 .DS_Store
@@ -25,7 +26,7 @@ Thumbs.db
 *.zip
 
 # Local planning, course docs, and presentation files (kept on disk, excluded from Git)
-rules.md
+AGENTS.md
 assignment.md
 PLAN.md
 reports/presentation.pptx
